@@ -1,0 +1,15 @@
+{
+  "name": "catan-relay",
+  "version": "1.0.0",
+  "description": "Dumb WebSocket relay so a home-hosted Catan game is reachable without port forwarding",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

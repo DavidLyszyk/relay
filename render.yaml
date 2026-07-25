@@ -1,0 +1,11 @@
+# Render Blueprint. If this file is at the root of the repo you connect, Render's
+# "Blueprint" flow reads it and configures everything below automatically — you don't
+# have to fill the settings in by hand.
+services:
+  - type: web           # a public service that accepts inbound WebSocket connections
+    name: catan-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /  # server.js answers a plain GET, so Render sees it as healthy
